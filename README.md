@@ -1,4 +1,4 @@
-# Resume Coach – CI/CD Pipeline
+# Resume Coach – CI/CD Pipelinee
 
 ENSF 519 (Principles of DevOps), Fall 2026, final project for **Group 9**: Fateh Ali Bukhari and Muhammad Zain.
 
